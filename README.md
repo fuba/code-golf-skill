@@ -10,4 +10,4 @@ Anybatross など、標準入力と標準出力を使うコードゴルフ向け
 python3 .agents/skills/code-golf/scripts/check.py cases.json s001.pl s002.pl
 ```
 
-[Perl の短縮技法](.agents/skills/code-golf/references/perl.md) · [Anybatross の運用](.agents/skills/code-golf/references/anybatross.md) · [検証記録](docs/validation.md)
+[Perl の短縮技法](.agents/skills/code-golf/references/perl.md) · [Anybatross の運用](.agents/skills/code-golf/references/anybatross.md) · [検証記録](docs/validation.md) · [初期プロンプト](docs/initial-prompt.md)
